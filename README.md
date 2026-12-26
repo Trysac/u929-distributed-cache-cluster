@@ -4,11 +4,19 @@ Teams that build a replicated cache learn that the hard part is not the hash map
 
 ## Installation
 
+The artifact is not on Maven Central yet. Build it from the source (Java 21, Maven 3.9):
+
+```bash
+git clone https://github.com/Trysac/u929-distributed-cache-cluster
+cd u929-distributed-cache-cluster
+mvn install -DskipTests
+```
+
 ```xml
 <dependency>
   <groupId>io.github.trysac</groupId>
   <artifactId>distributed-cache-cluster</artifactId>
-  <version>1.0.0</version>
+  <version>0.1.0</version>
 </dependency>
 ```
 
